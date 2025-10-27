@@ -1,0 +1,16 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Global styles */
+/* Global styles */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f3f4f6; /* gray-100 */
+  color: #111827; /* gray-900 */
+}
+
+code {
+  font-family: monospace;
+}

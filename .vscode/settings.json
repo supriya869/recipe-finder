@@ -1,0 +1,11 @@
+{
+  // Treat this specific CSS file as PostCSS so the language server
+  // understands Tailwind/PostCSS at-rules like @apply and @tailwind.
+  "files.associations": {
+    "src/index.css": "postcss"
+  },
+
+  // The built-in CSS linter doesn't know about Tailwind's at-rules; ignore them
+  // so you don't get 'Unknown at rule @apply' errors in the editor.
+  "css.lint.unknownAtRules": "ignore"
+}
